@@ -1,0 +1,1 @@
+void GuessNumber(int number);
