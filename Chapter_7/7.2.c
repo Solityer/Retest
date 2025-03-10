@@ -1,3 +1,4 @@
+//在例7.1的基础上,增加对函数入口参数合法性的检查
 #include <stdio.h>
 long fact(int m);
 int main()
@@ -23,7 +24,7 @@ long fact(int m)
     long result = 1;
     if(m < 0)    //增加对函数入口参数合法性的检查
     {
-        printf("Input data error!\n");
+        return -1;
     }
     else
     {

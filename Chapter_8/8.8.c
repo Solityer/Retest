@@ -1,3 +1,4 @@
+//在例8.7程序基础上,要求输入学生成绩的同时输入学生的学号,并且将学生的学号随分数排序结果一同输出
 #include <stdio.h>
 #define N 40
 int ReadScore(int score[],long num[]);

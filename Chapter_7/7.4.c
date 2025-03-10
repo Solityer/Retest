@@ -1,3 +1,4 @@
+//计算组合数 (m!)/[k!(m-k)!]  m<=k
 #include <stdio.h>
 unsigned long fact(int n);
 int main()

@@ -1,3 +1,4 @@
+//在例7.2的基础上,继续增加对函数返回值的检查
 #include <stdio.h>
 unsigned long fact(int n);
 int main()

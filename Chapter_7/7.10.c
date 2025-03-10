@@ -1,3 +1,4 @@
+//利用静态变量计算n的阶乘
 #include <stdio.h>
 long func(int n);
 int main()

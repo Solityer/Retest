@@ -1,3 +1,4 @@
+//用递归方法计算整数n的阶乘n!
 #include <stdio.h>
 long fact(int n);
 int main()

@@ -1,3 +1,4 @@
+//猜数字游戏(模块化设计)
 #include <stdio.h>
 #include <time.h>
 #include <stdlib.h>

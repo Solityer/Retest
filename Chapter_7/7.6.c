@@ -1,3 +1,4 @@
+//用递归方法编程计算Fibonacci数列
 #include <stdio.h>
 long fib(int n);
 int main()

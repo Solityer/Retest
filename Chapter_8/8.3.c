@@ -1,3 +1,4 @@
+//从键盘输入某年某月(包括闰年),编程输出该年的该月拥有的天数
 #include <stdio.h>
 #define MONTH 12
 int main()

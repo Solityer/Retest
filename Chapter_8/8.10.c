@@ -1,3 +1,4 @@
+//在例8.9的基础上,改用折半查找法,实现学生成绩的查找.假设按学生的学号从小到大的顺序,输入学生的成绩
 #include <stdio.h>
 #define N 40
 int ReadScore(int score[],long num[]);

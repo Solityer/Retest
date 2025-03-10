@@ -1,3 +1,4 @@
+//从键盘输入某班学生某门课的成绩(已知每班人数最多不超过四十人),当输入成绩为负值时,表示输入结束,试编程计算并打印最大值
 #include <stdio.h>
 #define N 40
 int ReadScore(int score[]);

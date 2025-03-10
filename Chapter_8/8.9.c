@@ -1,3 +1,5 @@
+//从键盘输入某班学生某门课的成绩(已知每班人数最多不超过四十人),当输入成绩为负值时,表示输入结束
+//试编程从键盘任意输入一个学号,查找该学号学生的成绩
 #include <stdio.h>
 #define N 40
 int ReadScore(int score[],long num[]);
@@ -45,7 +47,5 @@ int BinSearch(long num[],long x,int n)
         else
             return mid;
     }
-
-
     return -1;
 }

@@ -1,3 +1,4 @@
+//编程实现显示用户输入的月份拥有的天数(不包括闰月的月份)
 #include <stdio.h>
 #define MONTHS 12
 int main()

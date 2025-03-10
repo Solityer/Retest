@@ -1,6 +1,7 @@
+//在例7.6用递归方法编程输出Fibonacci数列的基础上,同时打印出计算Fibonacci数列中每一项时,所需递归调用次数
 #include <stdio.h>
 long fib(int n);
-int count;
+int count;  //全局变量count用于累计递归函数被调用的次数,自动初始化为零
 int main()
 {
     int n,i,x;

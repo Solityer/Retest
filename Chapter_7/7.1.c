@@ -1,3 +1,4 @@
+//用迭代法计算n!
 #include <stdio.h>
 long fact(int m);
 int main()
