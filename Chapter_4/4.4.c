@@ -1,3 +1,4 @@
+//函数scanf()对输入数据的格式要求
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,4 @@
+//按格式输入数据，计算加减法
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,4 @@
+//如何输出a、b、c三个变量的值
 #include <stdio.h>
 int main()
 {

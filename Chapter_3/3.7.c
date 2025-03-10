@@ -1,3 +1,4 @@
+//编程从键盘输入a、b、c的值,其中a、b、c是三角形的三边长。计算并输出三角形的面积
 #include <stdio.h>
 #include <math.h>
 int main()

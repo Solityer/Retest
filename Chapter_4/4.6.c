@@ -1,3 +1,4 @@
+//从键盘先后输入int型、char型和float型数据,要求每输入一个数据就显示出这个数据的类型和数据值
 #include <stdio.h>
 int main()
 {

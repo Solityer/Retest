@@ -1,3 +1,5 @@
+/*编程设计一个简单的猜数游戏,先由计算机想一个数请用户猜,
+如果用户猜对了,则计算机给出提示right!,否则提示wrong!,并告诉用户所猜的数是大还是小*/
 #include <stdio.h>
 #include <stdlib.h>
 int main()

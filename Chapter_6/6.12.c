@@ -1,3 +1,4 @@
+//用continue语句代替例6.11程序中的break
 #include <stdio.h>
 int main()
 {
@@ -10,6 +11,6 @@ int main()
             continue;
         printf("n = %d\n",n);
     }
-    END:printf("Program is over!\n");
+    printf("Program is over!\n");
     return 0;
 }

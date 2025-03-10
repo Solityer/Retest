@@ -1,3 +1,4 @@
+//计算并演示每种数据类型所占的内存空间大小
 #include <stdio.h>
 int main()
 {

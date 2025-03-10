@@ -1,3 +1,4 @@
+//修改例6.8程序,增强程序的健壮性,使其具有:遇到不正确使用或非法数据输入时避免出错的能力
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>

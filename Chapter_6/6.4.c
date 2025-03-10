@@ -1,5 +1,6 @@
+//从键盘输入n值,然后计算并输出1!+2!+3!+...+n!
 #include <stdio.h>
-int main(void)
+int main()
 {
     int n;
     long p, sum = 0;

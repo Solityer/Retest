@@ -1,3 +1,4 @@
+//编程将输入的百分之成绩转换为五分制成绩输出
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,4 @@
+//输入两个整型数，计算并输出两个整数的最大值
 #include <stdio.h>
 int main()
 {

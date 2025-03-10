@@ -1,3 +1,4 @@
+//强制类型转换运算符的使用
 #include <stdio.h>
 int main()
 {

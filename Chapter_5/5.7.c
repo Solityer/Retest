@@ -1,3 +1,4 @@
+//编程输入三角形的三条边a、b、c,判断他们能否构成三角形。若能构成，指出是何种三角形
 #include <stdio.h>
 #include <math.h>
 #define EPS 1e-1

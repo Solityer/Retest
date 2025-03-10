@@ -1,3 +1,5 @@
+/*将例6.9改为:每次运行程序可以猜多个数,每个数最多猜可猜十次,若十次仍未猜对则停止本次猜数,
+给出如下提示信息询问用户是否继续猜数:do you want to continue*/
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>

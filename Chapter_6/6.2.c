@@ -1,3 +1,4 @@
+//从键盘输入n,然后计算并输出n!
 #include <stdio.h>
 int main(void)
 {

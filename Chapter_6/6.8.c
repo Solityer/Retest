@@ -1,3 +1,4 @@
+///将例6.7的猜数游戏改为:每次猜数只允许用户最多猜10次，即用户猜对了或者猜了十次仍未猜对,都结束游戏
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
