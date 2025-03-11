@@ -1,3 +1,4 @@
+//字符串转换函数用法
 #include <stdio.h>
 #include <stdlib.h>
 int main()

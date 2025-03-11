@@ -1,3 +1,4 @@
+//输入一行字符,统计其中的英文字符、数字字符、空格和其他字符的个数
 #include <stdio.h>
 #define N 80
 #include <ctype.h>
