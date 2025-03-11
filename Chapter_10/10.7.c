@@ -1,3 +1,4 @@
+//模拟实现字符串处理函数strcat()的功能
 #include <stdio.h>
 #define N 80
 char *MyStrcat(char *dstStr,char *srcStr);

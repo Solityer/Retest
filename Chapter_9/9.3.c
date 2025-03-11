@@ -1,3 +1,4 @@
+//使用指针变量,通过间接寻址输出变量的值
 #include <stdio.h>
 int main()
 {

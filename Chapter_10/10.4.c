@@ -1,3 +1,4 @@
+//编程实现按奥运会参赛国国名在字典中的顺序对其入场次序进行排序(假设参赛国不超多150个)
 #include <stdio.h>
 #include <string.h>
 #define MAX_LEN 10
@@ -8,7 +9,7 @@ int main() {
     char name[N][MAX_LEN];
     printf("How many countries?");
     scanf("%d",&n);
-    getchar();
+    getchar(); //读走输入缓冲区中的回车符
     printf("Input their names:\n");
     for(i = 0; i < n; ++i)
     {

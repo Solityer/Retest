@@ -1,3 +1,4 @@
+//修改例8.7中的排序函数,使其既能实现对学生成绩的升序排序,又能实现对学生成绩的降序排序
 #include <stdio.h>
 #define N 40
 int ReadScore(int score[]);

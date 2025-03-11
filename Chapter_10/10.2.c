@@ -1,3 +1,4 @@
+//用字符指针来编程实现
 #include <stdio.h>
 #define N 12
 int main() {

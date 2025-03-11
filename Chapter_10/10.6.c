@@ -1,3 +1,4 @@
+//模拟实现字符串处理函数strlen()的功能
 #include <stdio.h>
 unsigned int MyStrlen(const char str[]);
 int main()

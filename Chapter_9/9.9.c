@@ -1,3 +1,5 @@
+//修改例9.8中的程序实例,用函数指针编程实现一个通用的排序函数
+//既能实现对学生成绩的升序排序,又能实现对学生成绩的降序排序
 #include <stdio.h>
 #define N 40
 int ReadScore(int score[]);

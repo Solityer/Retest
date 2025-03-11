@@ -1,3 +1,4 @@
+//按引用调用
 #include <stdio.h>
 void Fun(int *par);
 int main()

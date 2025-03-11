@@ -1,3 +1,5 @@
+//从键盘输入某班学生某门课的成绩,每班人数最多不超过四十人,具体人数由键盘输入
+//编程实现计算并输出最高分及相应学生的学号
 #include <stdio.h>
 #define N 40
 void FindMax(int score[],long num[],int n,int *pMaxScore,long *pMaxNum);

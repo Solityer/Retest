@@ -1,3 +1,4 @@
+//模拟实现字符串处理函数strcpy()的功能
 #include <stdio.h>
 #define N 80
 void MyStrcpy(char dstStr[],char srcStr[]);

@@ -1,3 +1,4 @@
+//从键盘输入一个人名,并把它显示在屏幕上
 #include <stdio.h>
 #define N 12
 int main() {

@@ -1,3 +1,4 @@
+//使用指针变量在屏幕上显示变量的地址值
 #include <stdio.h>
 int main()
 {
