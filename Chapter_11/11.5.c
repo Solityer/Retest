@@ -1,3 +1,4 @@
+//演示命令行参数与函数main()各形参之间的关系 
 #include <stdio.h>
 int main(int argc,char *argv[])
 {

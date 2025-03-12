@@ -1,3 +1,4 @@
+//数组和指针变量作为函数参数，演示数组元素的引用 
 #include <stdio.h>
 void InputArray(int *pa,int n);
 void OutputArray(int *pa,int n);

@@ -1,3 +1,4 @@
+//输入一个不带空格的字符串并显示到屏幕上
 #include <stdio.h>
 #include <stdlib.h>
 char *GetStr();

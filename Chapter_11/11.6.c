@@ -1,3 +1,4 @@
+//编程输入某班学生的某门课成绩,计算并输出其平均分,学生人数由键盘输入 
 #include <stdio.h>
 #include <stdlib.h>
 void InputArray(int *p, int n);
