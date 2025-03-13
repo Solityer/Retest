@@ -1,3 +1,4 @@
+//结构体变量的赋值和引用方法
 #include <stdio.h>
 typedef struct date
 {

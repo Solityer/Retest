@@ -1,3 +1,4 @@
+//修改例12.3,用结构体数组作函数参数编程并输出计算学生的平均分
 #include <stdio.h>
 #define N 30
 typedef struct date

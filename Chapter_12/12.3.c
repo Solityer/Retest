@@ -1,3 +1,4 @@
+//利用结构体数组计算每个学生的4门课程的平均分
 #include <stdio.h>
 typedef struct date
 {

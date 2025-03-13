@@ -1,3 +1,4 @@
+//共用体所占内存字节数的计算方法
 #include <stdio.h>
 union sample
 {

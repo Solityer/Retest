@@ -1,3 +1,4 @@
+//从函数返回结构体变量的值
 #include <stdio.h>
 struct date
 {
